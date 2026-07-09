@@ -1,0 +1,12 @@
+services:
+
+  pgvector:
+    image: "pgvector/pgvector:0.8.4-pg18-trixie"
+    environment:
+      POSTGRES_USER: satyam
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: springAI
+    labels:
+      - "org.springframework.boot.service-connection=postgres"
+    ports:
+      - "5432"
